@@ -62,7 +62,7 @@ Algo sobre mí : Tengo dos hermanos
 | `git init` | |
 | `git status` | |
 | `git add .` | |
-| `git commit -m "..."` | |
+| `git commit -m "..."` |  |
 | `git log --oneline` | |
 | `git push` | |
 
