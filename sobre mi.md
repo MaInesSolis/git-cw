@@ -2,4 +2,4 @@
 **Instructor**: Daniel Rodriguez Martinez
 **Color Favorito**: No sé
 **Apodo**: Inés
-**Mascota**: Gato
+**Mascota**: Memela
