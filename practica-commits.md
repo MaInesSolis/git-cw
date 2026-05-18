@@ -59,12 +59,12 @@ Algo sobre mí : Tengo dos hermanos
 
 | Comando | ¿Qué hace? |
 |---------|------------|
-| `git init` | |
-| `git status` | |
-| `git add .` | |
-| `git commit -m "..."` |  |
-| `git log --oneline` | |
-| `git push` | |
+| `git init` |Iniciar un nuevo repositorio Git  |
+| `git status` |Muestra el estado de los archivos |
+| `git add .` |Agrega los cambios para el commit |
+| `git commit -m "..."` | Guarda los cambios junto com una descripcion  |
+| `git log --oneline` | Muestra el historial de cambios |
+| `git push` |Sube los cambios a GitHub |
 
 ---
 
