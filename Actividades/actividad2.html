@@ -1,28 +1,63 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content ="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Maria Solís">
-    <meta name="description" content="Actividad 2, describir un codigo en lenguaje C">
-    <title>Actividad 2</title>
+    <meta charset="UTF-8">
+    <meta name="viewpport" content ="width?device-width, initial-scale=1.0">
+    <meta name="author" content="Maria Solís">
+    <meta name="description" content="Actividad 2, describir un codigo en lenguaje C">
+    <title>Actividad 2</title>
 </head>
 
 <body>
-    <pre><code>
-    #include &lt;stdio.h&gt;
-    int main()
-    {
-        int edad;
-        printf("¿Cuántos años tienes? ");
-        scanf("%d", &edad);
-        if(edad>=18){
-            printf("Eres mayor de edad.\n");
-        } else {
-            printf("Eres menor de edad.\n");
-        }
-        return 0;
-    }
-    </code></pre>
+
+    <h1>Análisis de codigó en Lenguaje C</h1>
+
+    <h2>¿Qué es el lenguaje C?</h2>
+    <p>El Lenguaje C es un lenguaje de programación estructurado,
+        que sirve para darle instrucciones directas al hardware de la computadora. 
+    </p>
+
+    <hr>
+
+    <h3>Código</h3>
+
+    <pre><code>
+    #include &lt;stdio.h&gt;
+    int main()
+    {
+        int edad;
+        printf("¿Cuántos años tienes? ");
+        scanf("%d", &edad);
+        if(edad>=18){
+            printf("Eres mayor de edad.\n");
+        } else {
+            printf("Eres menor de edad.\n");
+        }
+        return 0;
+    }
+    </code></pre>
+
+    <p> El primer paso para trabajar con lenguaje C es declarar las bibliotecas como se muestra en la primera línea <code>#include &lt;stdio.h&gt;</code> <br>
+    En este caso se esta usando la libreria standar de input y output. La libreria incluye una serie de funciones ya programadas que usaremos en el código. </p>
+
+    <p>Seguido de eso en la segunda linea se crea una función que como su nombre lo idica es la principal (Una forma de identificar las funciones es por el uso de parentesis) y se abren llaves para imdicar que lo que sigue forma parte de esta función <br>
+    Al escribir nuestra funcion se indica el tipo de variable (si es el caso) de salida, el nombre de la función y los parametros de entrada (en su defecto se queda vacio)</p>
+
+    <p>A continuación se crea una variable de tipo entero (<code>int edad</code>) y se le asigna un nombre. Una variable es un espacio en la memoria RAM al que se el asigna un tipo, un nombre y un valor. En este caso entero, edad y aún no se le asigna un valor específico.</p>
+
+    <p><code>printf("...");</code> Es una función que manda a la terminal el texto que se encuentra entre parentesis y entre comillas. Ya que estamos mandando una serie de caracteres (string) se ocupan las comillas en caso de mandar un solo caracter se usarían apostrofes.</p>
+
+    <p>Al usar <code>scanf("%d", &edad);</code> Lo que es esta haciendo es escanear la informacion que el usario ingreso en la terminal y por medio del & (un apuntador) se indica a que localidad de memoria se va a almacenar la información, en esta caso la direccion que ocupa la variable edad.</p>
+
+    <p>A continuación en el código se usa una condicional doble, <code>if(edad&gt;=18)</code> esta  comparando el valor guardado en la variable edad para ver si es mayor o igual a 18 en caso de ser verdadero se manda a la terminal un mensaje y en caso de que no se cumpla <code>else</code> se manda otro mensaje con <code>printf("");</code></p>
+
+    <p>Finalmente en la ultima línea se ocupa <code>return 0;</code> para indicar que la función va a devolver un valor igual a 0, lo que indica que la función se ejecuto con exito y lleva al fin del programa. </p> 
+
+    <hr>
+
+    <h4>Nota</h4>
+    <p>Al trabajar en lenguaje C es importante añadir un punto y coma al terminar de escribir la función, en caso de estar usando una condicional esto no se cumple.</p>
+
+
 </body>
 </html>
