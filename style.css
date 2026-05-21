@@ -1,0 +1,21 @@
+table, th, td{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        .integrantes{
+            background-color: #FF7559;
+        }
+
+        #HatsiColor{
+            background-color: red;
+        }
+        #AxelColor{
+            background-color: red;
+        }
+        #MontseColor{
+            background-color: green;
+        }
+        #InesColor{
+            background-color: lightblue;
+        }
